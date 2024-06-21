@@ -38,6 +38,13 @@ https://github.com/City-of-Kenai/dipnet-admin
 
 Publish changes to heroku: `git push heroku master`
 
-KPOS
+## KPOS
+
+ssh into kpos1:
+`ssh -p 2287 smclane@cok.afterzero.org`
+
+From kpos1, ssh into kposdb:
+
+`ssh kposdb`
 
 https://github.com/mfrederickson/kpos
