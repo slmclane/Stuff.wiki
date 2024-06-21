@@ -8,6 +8,10 @@ Backend is dipnet-admin on Heroku. Used for announcements
 
 ## dipnet-admin
 
+https://github.com/City-of-Kenai/dipnet-admin
+
 Publish changes to heroku: `git push heroku master`
 
 KPOS
+
+https://github.com/mfrederickson/kpos
