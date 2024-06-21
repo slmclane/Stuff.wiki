@@ -1,8 +1,34 @@
 Welcome to the Stuff wiki!
 
-Kenai Dipnet App - only for iPhone
+## Kenai Dipnet App
 
-Content is managed ad [kenaidipnet.goodbarber.app](https://kenaidipnet.goodbarber.app/manage/app/design/) - From My App, select Structure on the right-side menu. The files for the app can be viewed and downloaded from here. You can copy the files to a local web server, and it will function the same way as the mobile app. Most of the stuff you need to edit is in `dashboard.js`.
+Content is managed at [kenaidipnet.goodbarber.app](https://kenaidipnet.goodbarber.app/manage/app/design/) - From My App, select Structure on the right-side menu. The files for the app can be viewed and downloaded from here. You can copy the files to a local web server, and it will function the same way as the mobile app. Most of the stuff you need to edit is in `dashboard.js`.
+
+`function getTides()`
+
+* Get `div.tides-table` from the summary page
+* set http request variable, on ready state change function
+* set the HTML of div.tides-table to html response
+* Get the html from tides/table from dipnet-admin:
+
+```
+xhttp.open("GET", "https://lit-hamlet-65777.herokuapp.com/tides/table?year=" + year + "&month=" + month, true);
+```
+
+Changed to
+
+```
+xhttp.open("GET", "https://lit-hamlet-65777.herokuapp.com/tides/table", true);
+```
+`function highlightTodaysTide()`
+
+Get the row from the table for the current day, and put it in the `#tides .current` element.
+
+```
+var today_el = document.querySelector("ul.tides li[data-day='" + d.toString() + "']");
+document.querySelector('#tides .current').innerHTML = today_el.innerHTML;
+```
+
 
 Backend is dipnet-admin on Heroku. Used for announcements
 
