@@ -40,6 +40,8 @@ Publish changes to heroku: `git push heroku master`
 
 ## KPOS
 
+https://github.com/mfrederickson/kpos
+
 ssh into kpos1:
 `ssh -p 2287 smclane@cok.afterzero.org`
 
@@ -47,4 +49,12 @@ From kpos1, ssh into kposdb:
 
 `ssh kposdb`
 
-https://github.com/mfrederickson/kpos
+### Backups
+
+Backup directory is on kposdb:
+
+`/home/mfrederickson/backups`
+
+Most recent backup is named `kpos.sql`.
+
+Backups are taken daily, old backups are compressed. 
