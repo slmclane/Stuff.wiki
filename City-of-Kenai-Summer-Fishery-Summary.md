@@ -6,4 +6,8 @@ Content is managed ad [kenaidipnet.goodbarber.app](https://kenaidipnet.goodbarbe
 
 Backend is dipnet-admin on Heroku. Used for announcements
 
+## dipnet-admin
+
+Publish changes to heroku: `git push heroku master`
+
 KPOS
