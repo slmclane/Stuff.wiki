@@ -80,18 +80,7 @@ on kposdb: `/etc/hosts`
 
 ```
 
-### Timesheet
-
-| date | time  | description
-|---|---|---|
-| 7/3/24 | 0.5 | reset receipt numbers |
-| 7/15/24 | 2.5 | went to NB1 for screen issue, debugged card swipe issue |
-| 7/16/24 | 2 | outage log inspection, data export |
-| 7/19/24 | 1 | user auth log inspection |
-| 7/23/24 | 1 | went to NB shack |
-
-
-Database refresh/data dump
+### Database refresh/data dump
 
 ssh into kpos1:
 `ssh -p 2287 smclane@cok.afterzero.org`
@@ -102,8 +91,12 @@ From kpos1, ssh into kposdb:
 Take a database backup from kposdb:
 `mysqldump -u kpos -p kpos --no-tablespaces >/tmp/kpos072424.sql`
 
+Exit kposdb: `exit`
+
 SCP to kpos1:
 `scp kposdb:/tmp/kpos072424.sql /tmp/`
+
+Exit kpos1: `exit`
 
 SCP to local machine:
 `scp -P 2287 cok.afterzero.org:/tmp/kpos072424.sql Downloads/kpos072424.sql`
@@ -126,3 +119,13 @@ order by t.id, s.id limit 9999999;
 ```
 
 
+### Timesheet
+
+| date | time  | description
+|---|---|---|
+| 7/3/24 | 0.5 | reset receipt numbers |
+| 7/15/24 | 2.5 | went to NB1 for screen issue, debugged card swipe issue |
+| 7/16/24 | 2 | outage log inspection, data export |
+| 7/19/24 | 1 | user auth log inspection |
+| 7/23/24 | 1 | went to NB shack |
+| 7/24/24 | 0.5 | data dump |
