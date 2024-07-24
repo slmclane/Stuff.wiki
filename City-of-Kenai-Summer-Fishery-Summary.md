@@ -87,6 +87,8 @@ on kposdb: `/etc/hosts`
 | 7/3/24 | 0.5 | reset receipt numbers |
 | 7/15/24 | 2.5 | went to NB1 for screen issue, debugged card swipe issue |
 | 7/16/24 | 2 | outage log inspection, data export |
+| 7/19/24 | 1 | user auth log inspection |
+| 7/23/24 | 1 | went to NB shack |
 
 old numbers:
 mysql> select id,last_permit_number from services;
