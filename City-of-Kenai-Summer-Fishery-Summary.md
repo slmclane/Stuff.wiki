@@ -93,8 +93,36 @@ on kposdb: `/etc/hosts`
 
 Database refresh/data dump
 
-```
+ssh into kpos1:
+`ssh -p 2287 smclane@cok.afterzero.org`
 
+From kpos1, ssh into kposdb:
+`ssh kposdb`
+
+Take a database backup from kposdb:
+`mysqldump -u kpos -p kpos --no-tablespaces >/tmp/kpos072424.sql`
+
+SCP to kpos1:
+`scp kposdb:/tmp/kpos072424.sql /tmp/`
+
+SCP to local machine:
+`scp -P 2287 cok.afterzero.org:/tmp/kpos072424.sql Downloads/kpos072424.sql`
+
+Refresh local db with backup:
+`mysql -u kpos -p kpos < Downloads/kpos072424.sql`
+
+
+After refreshing the database, run this query in MySQL Workbench and export the results to a .csv. Zip the csv and send to Dan. Set where clause to current year.
+```
+select t.*, u.name as attendant, l.name as location, c.*, s.name as service,
+(select max(payment_type) from payments p where p.transaction_id = t.id) as payment_type
+from transactions t 
+inner join users u on u.id = t.user_id
+inner join locations l on l.id = t.location_id
+inner join charges c on c.transaction_id = t.id
+inner join services s on c.service_id = s.id
+where (YEAR(t.created_at) = 2024)
+order by t.id, s.id limit 9999999;
 ```
 
 
