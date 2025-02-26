@@ -30,5 +30,8 @@ Directly inheriting from ActiveRecord::Migration is not supported. Please specif
 
 Need to see how I set it up on my VM on my old computer and get database backup. 
 
-2/24/25 1.5 hrs - set up ubuntu and started ruby/rails setup
+|--|--|--|
+|--|--|--|
+| 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup |
 2/25/25 1.5 hrs - ruby/rails setup, mysql
+bla
