@@ -34,13 +34,13 @@ Need to see how I set it up on my VM on my old computer and get database backup.
 Manually changed migration files in my old VM to specify rails version.
 
 Attempted to migrate, got an error saying indexes already exist. Commented out line in the error, dropped DB and remade DB with these commands:
-* rails db:migrate - got error
+* ran `rails db:migrate` - got error
 * commented out line in error
-* ran bin/rails db:environment:set RAILS_ENV=development
-* ran rails db:drop
-* in mysql, created kpos db
-* in mysql, granted permissions to kpos user
-* re-ran rails db:migrate
+* ran `bin/rails db:environment:set RAILS_ENV=development`
+* ran `rails db:drop`
+* in mysql, created kpos db `create database kpos;`
+* in mysql, granted permissions to kpos user `grant all on kpos.* to 'kpos'@'localhost';`
+* re-ran `rails db:migrate`
 
 Did this for each index that caused an error. Listed below:
 
