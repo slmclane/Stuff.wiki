@@ -30,8 +30,55 @@ Directly inheriting from ActiveRecord::Migration is not supported. Please specif
 
 Need to see how I set it up on my VM on my old computer and get database backup. 
 
+
+Manually changed migration files in my old VM to specify rails version.
+
+Attempted to migrate, got an error saying indexes already exist. Commented out line in the error, dropped DB and remade DB with these commands:
+* rails db:migrate - got error
+* commented out line in error
+* ran bin/rails db:environment:set RAILS_ENV=development
+* ran rails db:drop
+* in mysql, created kpos db
+* in mysql, granted permissions to kpos user
+* re-ran rails db:migrate
+
+Did this for each index that caused an error. Listed below:
+
+```
+ArgumentError: Index name 'index_transactions_on_location_id' on table 'transactions' already exists
+/home/kpos/Projects/kpos/db/migrate/20130325071310_create_transactions.rb:15:in `change'
+
+ArgumentError: Index name 'index_transactions_on_user_id' on table 'transactions' already exists
+/home/kpos/Projects/kpos/db/migrate/20130325071310_create_transactions.rb:14:in `change'
+
+ArgumentError: Index name 'index_services_on_location_id' on table 'services' already exists
+/home/kpos/Projects/kpos/db/migrate/20130324063026_create_services.rb:20:in `change'
+
+ArgumentError: Index name 'index_charges_on_transaction_id' on table 'charges' already exists
+/home/kpos/Projects/kpos/db/migrate/20130325072115_create_charges.rb:15:in `change'
+
+ArgumentError: Index name 'index_charges_on_service_id' on table 'charges' already exists
+/home/kpos/Projects/kpos/db/migrate/20130325072115_create_charges.rb:16:in `change'
+
+ArgumentError: Index name 'index_payments_on_transaction_id' on table 'payments' already exists
+/home/kpos/Projects/kpos/db/migrate/20130325073243_create_payments.rb:11:in `change'
+
+ArgumentError: Index name 'index_timeclocks_on_user_id' on table 'timeclocks' already exists
+/home/kpos/Projects/kpos/db/migrate/20150605190844_create_timeclocks.rb:11:in `change'
+
+ArgumentError: Index name 'index_timeclocks_on_location_id' on table 'timeclocks' already exists
+/home/kpos/Projects/kpos/db/migrate/20150605190844_create_timeclocks.rb:12:in `change'
+```
+
+Successfully got kpos running locally on new server. Need to migrate old database from kposdb and deploy to new server. Also need to upgrade ruby and rails for this application. 
+
 |--|--|--|
 |--|--|--|
-| 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup |
-2/25/25 1.5 hrs - ruby/rails setup, mysql
-bla
+| 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
+2/25/25 | 1.5 hrs | ruby/rails setup, mysql 
+2/27/25 | 0.25 hrs | checked old VM for kpos changes 
+3/1/25 | 1 hrs | checked other old VM, fixed db migration 
+|--|--|--|
+|--|--|--|
+|--|--|--|
+|--|--|--|
