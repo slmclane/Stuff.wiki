@@ -72,13 +72,25 @@ ArgumentError: Index name 'index_timeclocks_on_location_id' on table 'timeclocks
 
 Successfully got kpos running locally on new server. Need to migrate old database from kposdb and deploy to new server. Also need to upgrade ruby and rails for this application. 
 
+Import old database
+
+Obtained backup kpos080124 from kposdb. Received an error when running import command:
+
+>ERROR 1419 (HY000) at line 510: You do not have the SUPER privilege and binary logging is enabled (you *might* want to use the less safe log_bin_trust_function_creators variable)
+
+Fixed by setting variable in mysql
+
+`mysql> SET GLOBAL log_bin_trust_function_creators = 1;` 
+
+
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
 2/25/25 | 1.5 hrs | ruby/rails setup, mysql 
 2/27/25 | 0.25 hrs | checked old VM for kpos changes 
 3/1/25 | 1 hrs | checked other old VM, fixed db migration 
-|--|--|--|
-|--|--|--|
+|3/2/25|0.5 hrs| backed up database from other dev vm|
+|3/5/25|0.75 hrs|backed up db from kposdb, imported db backup|
 |--|--|--|
 |--|--|--|
