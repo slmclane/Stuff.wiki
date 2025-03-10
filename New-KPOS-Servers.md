@@ -82,7 +82,26 @@ Fixed by setting variable in mysql
 
 `mysql> SET GLOBAL log_bin_trust_function_creators = 1;` 
 
+Successfully ran application on localhost. Received an error after logging in, the `timing_stats` sql query fails due to a syntax error. Fixed this by removing the call to it on the navbar: 
 
+navigation.html.erb:
+```
+        <%# <span class="navbar-text">
+          <%= timing_stats(current_user.id, ENV["MY_LOCATION"]) %>
+        <%# </span> %>
+```
+
+Updated ruby and rails in the gemfile. Had to update these gems to start the server:
+* jbuilder 2.13.0 (was 2.10.0)
+* spring-watcher-listen 2.1.0 (was 2.0.1) - also updated spring to 4.0
+* devise 4.9.4 (was 4.7.2)
+* bootsnap 1.18.4 (was 1.4.6)
+* listen 3.9.0 (was 3.0.8)
+* capistrano 3.19.2 (was 3.8.2)
+
+Attempted a deploy to staging. Initially failed because `/var/webapps` didn't exist. Created the folder manually and gave deploy account permissions. Staging deploy stopped due to another error: ` ERROR linked file /var/webapps/kpos/shared/config/database.yml does not exist on localhost`
+
+Need to check the file on the production server and consider copying it to local computer.
 
 |--|--|--|
 |--|--|--|
@@ -92,5 +111,5 @@ Fixed by setting variable in mysql
 3/1/25 | 1 hrs | checked other old VM, fixed db migration 
 |3/2/25|0.5 hrs| backed up database from other dev vm|
 |3/5/25|0.75 hrs|backed up db from kposdb, imported db backup|
-|--|--|--|
+|3/9/2025|1.5 hrs|updated ruby, rails and dependent gems. Attempted deploy to localhost on dipnet5 computer|
 |--|--|--|
