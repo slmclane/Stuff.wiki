@@ -103,6 +103,14 @@ Attempted a deploy to staging. Initially failed because `/var/webapps` didn't ex
 
 Need to check the file on the production server and consider copying it to local computer.
 
+Copied database.yml, application.yml and master.key from kposdb to dipnet5.
+
+Attempted deploy, rvm was not found. Commented out require capistrano-rvm in capfile. There isn't a check for ruby version during deploy process now. 
+
+Attempted deploy again, bundle was not found. This is because ruby isn't installed for the deploy user. running `which ruby` shows that it runs from the kpos user's folder. On kposdb, which ruby returns a location in the usr folder.
+
+installed ruby 3.4.2 via mise as the deploy user. Consider switching to rbenv. 
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
@@ -111,5 +119,6 @@ Need to check the file on the production server and consider copying it to local
 3/1/25 | 1 hrs | checked other old VM, fixed db migration 
 |3/2/25|0.5 hrs| backed up database from other dev vm|
 |3/5/25|0.75 hrs|backed up db from kposdb, imported db backup|
-|3/9/2025|1.5 hrs|updated ruby, rails and dependent gems. Attempted deploy to localhost on dipnet5 computer|
+|3/9/25|1.5 hrs|updated ruby, rails and dependent gems. Attempted deploy to localhost on dipnet5 computer|
+|3/14/25|1.5 hrs|troubleshoot local deploy|
 |--|--|--|
