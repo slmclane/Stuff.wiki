@@ -111,6 +111,8 @@ Attempted deploy again, bundle was not found. This is because ruby isn't install
 
 installed ruby 3.4.2 via mise as the deploy user. Consider switching to rbenv. 
 
+uninstalled ruby and installed rbenv with ruby 3.4.2. Logged in as deploy and installed rbenv and ruby. Still can't deploy to localhost as kpos due to outdated ssh gems (fixed) and Net::SSH::HostKeyMismatch:. Need to either remake my key or ask Marvin how he deployed kpos. Ask if he deployed to kposdb first and did individual deploys for each server, etc.
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
@@ -121,4 +123,5 @@ installed ruby 3.4.2 via mise as the deploy user. Consider switching to rbenv.
 |3/5/25|0.75 hrs|backed up db from kposdb, imported db backup|
 |3/9/25|1.5 hrs|updated ruby, rails and dependent gems. Attempted deploy to localhost on dipnet5 computer|
 |3/14/25|1.5 hrs|troubleshoot local deploy|
+|3/17/25|0.5 hrs|troubleshoot local deploy|
 |--|--|--|
