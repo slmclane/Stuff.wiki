@@ -124,4 +124,5 @@ uninstalled ruby and installed rbenv with ruby 3.4.2. Logged in as deploy and in
 |3/9/25|1.5 hrs|updated ruby, rails and dependent gems. Attempted deploy to localhost on dipnet5 computer|
 |3/14/25|1.5 hrs|troubleshoot local deploy|
 |3/17/25|0.5 hrs|troubleshoot local deploy|
+|3/19/25|1 hrs|updated kposch to ubuntu 16|
 |--|--|--|
