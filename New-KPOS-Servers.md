@@ -113,6 +113,32 @@ installed ruby 3.4.2 via mise as the deploy user. Consider switching to rbenv.
 
 uninstalled ruby and installed rbenv with ruby 3.4.2. Logged in as deploy and installed rbenv and ruby. Still can't deploy to localhost as kpos due to outdated ssh gems (fixed) and Net::SSH::HostKeyMismatch:. Need to either remake my key or ask Marvin how he deployed kpos. Ask if he deployed to kposdb first and did individual deploys for each server, etc.
 
+Ran these commands to try to reolve key error:
+```
+ssh-keygen -R localhost
+ssh-keygen -R ::1
+
+ssh-keyscan -H localhost >> ~/.ssh/known_hosts
+ssh-keyscan -H ::1 >> ~/.ssh/known_hosts
+
+Check known hosts: cat ~/.ssh/known_hosts
+```
+
+also ssh'd into localhost to accept fingerprint: `ssh 127.0.0.1`
+
+got a different error after attempting deploy:
+```
+NotImplementedError: unsupported key type `ssh-ed25519' (NotImplementedError)
+net-ssh requires the following gems for ed25519 support:
+ * ed25519 (>= 1.2, < 2.0)
+ * bcrypt_pbkdf (>= 1.0, < 2.0)
+See https://github.com/net-ssh/net-ssh/issues/565 for more information
+Gem::MissingSpecError : "Could not find 'ed25519' (~> 1.2) among 241 total gem(s)
+```
+
+Added missing gems to gemfile, also added capistrano-rbenv to replace capsitran-rvm. Changed capfile too. Deploy failed again because ruby is not running on the deploy account.
+
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
@@ -125,4 +151,5 @@ uninstalled ruby and installed rbenv with ruby 3.4.2. Logged in as deploy and in
 |3/14/25|1.5 hrs|troubleshoot local deploy|
 |3/17/25|0.5 hrs|troubleshoot local deploy|
 |3/19/25|1 hrs|updated kposch to ubuntu 16|
+|3/22/25|1 hrs|updated kposch to ubuntu 18, troubleshoot deploy|
 |--|--|--|
