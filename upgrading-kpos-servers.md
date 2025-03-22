@@ -4,4 +4,6 @@ changed archive to old-versions, caused 404 errors on update, reverted back to a
 
 ran `apt-get dist-upgrade`, waiting to complete. should be on ubuntu 16 when done. 
 
-3/19 - 1 hr. Researched and started ubuntu upgrade on kposch.
+upgrade to ubuntu 16 complete. Repeated process with 18. Got some warnings but the upgrade completed. Reboot is required. Attempted `sudo reboot` but got an error: `System has not been booted with systemd as init system (PID 1). Can't operate.` 
+
+Updated sources.list to prepare for ubuntu 10 focal. Need to ask Dan to restart VM.
