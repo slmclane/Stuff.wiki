@@ -136,7 +136,7 @@ See https://github.com/net-ssh/net-ssh/issues/565 for more information
 Gem::MissingSpecError : "Could not find 'ed25519' (~> 1.2) among 241 total gem(s)
 ```
 
-Added missing gems to gemfile, also added capistrano-rbenv to replace capsitran-rvm. Changed capfile too. Deploy failed again because ruby is not running on the deploy account.
+Added missing gems to gemfile, also added capistrano-rbenv to replace capsitran-rvm. Changed capfile too. Deploy failed again because ruby is not running on the deploy account. Set local ruby version with rbenv. Added lines to deploy file to ignore deprecated flags. Deploy is still failing due to spellcheckers error. Attempted to run bundle install on the latest deployed folder, bundler and ruby are using the version on the master branch. Manually copied gemfile from dev folder and ran bundle install, it started installing gems. Rails seems to be running the old version. Need to push code and try again.
 
 
 |--|--|--|
@@ -151,5 +151,5 @@ Added missing gems to gemfile, also added capistrano-rbenv to replace capsitran-
 |3/14/25|1.5 hrs|troubleshoot local deploy|
 |3/17/25|0.5 hrs|troubleshoot local deploy|
 |3/19/25|1 hrs|updated kposch to ubuntu 16|
-|3/22/25|1 hrs|updated kposch to ubuntu 18, troubleshoot deploy|
+|3/22/25|2 hrs|updated kposch to ubuntu 18, troubleshoot deploy|
 |--|--|--|
