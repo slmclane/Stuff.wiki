@@ -153,4 +153,5 @@ Pushed code and deployed branch, got an error saying that there was no javascrip
 |3/17/25|0.5 hrs|troubleshoot local deploy|
 |3/19/25|1 hrs|updated kposch to ubuntu 16|
 |3/22/25|2 hrs|updated kposch to ubuntu 18, troubleshoot deploy|
+|3/24/25|0.75 hrs|troubleshoot deploy|
 |--|--|--|
