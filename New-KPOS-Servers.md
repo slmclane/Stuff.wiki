@@ -138,6 +138,7 @@ Gem::MissingSpecError : "Could not find 'ed25519' (~> 1.2) among 241 total gem(s
 
 Added missing gems to gemfile, also added capistrano-rbenv to replace capsitran-rvm. Changed capfile too. Deploy failed again because ruby is not running on the deploy account. Set local ruby version with rbenv. Added lines to deploy file to ignore deprecated flags. Deploy is still failing due to spellcheckers error. Attempted to run bundle install on the latest deployed folder, bundler and ruby are using the version on the master branch. Manually copied gemfile from dev folder and ran bundle install, it started installing gems. Rails seems to be running the old version. Need to push code and try again.
 
+Pushed code and deployed branch, got an error saying that there was no javascript runtime. Installed nodejs with apt install nodejs. Got another error on deploy saying my gems can't be found. SSHd as deploy user and ran bundle install in the latest release folder in webapps. Got another error from uglifier. Updated uglifier gem and changed environments/production.rb to use `config.assets.js_compressor = Uglifier.new(harmony: true)`. Deploy failed again due to the merchant gem not including rexml anymore. Added rexml to gemfile. Deploy still doesn't work due to an issue with uglifier. Need to switch from uglifier to terser or something. 
 
 |--|--|--|
 |--|--|--|
