@@ -8,4 +8,4 @@ upgrade to ubuntu 16 complete. Repeated process with 18. Got some warnings but t
 
 Updated sources.list to prepare for ubuntu 10 focal. Need to ask Dan to restart VM.
 
-Dan restarted VM but I can't ping.
+Dan restarted VM but I can't ping. Need to ask him to make sure kposch is connected to the internet and if he can access it on the network.
