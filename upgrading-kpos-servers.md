@@ -9,3 +9,9 @@ upgrade to ubuntu 16 complete. Repeated process with 18. Got some warnings but t
 Updated sources.list to prepare for ubuntu 10 focal. Need to ask Dan to restart VM.
 
 Dan restarted VM but I can't ping. Need to ask him to make sure kposch is connected to the internet and if he can access it on the network.
+
+updated to ubuntu 20. Had to comment out zabbix repo from sources.list.d because it was preventing the apt-get update from proceeding. Started to update to 22, but /boot ran out of available space. Attempted to delete old kernels, but all but one have dependencies that prevent them from being deleted. 
+
+https://help.ubuntu.com/community/RemoveOldKernels
+
+3/27/25 0.5 hrs updated kposch to ubuntu 20
