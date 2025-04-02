@@ -140,7 +140,7 @@ Added missing gems to gemfile, also added capistrano-rbenv to replace capsitran-
 
 Pushed code and deployed branch, got an error saying that there was no javascript runtime. Installed nodejs with apt install nodejs. Got another error on deploy saying my gems can't be found. SSHd as deploy user and ran bundle install in the latest release folder in webapps. Got another error from uglifier. Updated uglifier gem and changed environments/production.rb to use `config.assets.js_compressor = Uglifier.new(harmony: true)`. Deploy failed again due to the merchant gem not including rexml anymore. Added rexml to gemfile. Deploy still doesn't work due to an issue with uglifier. Need to switch from uglifier to terser or something. 
 
-Switched from ug to terser. Ran npm init in kpos root folder. Installed esline and used it to find javascript errors. Would these work in ES5 not ES6?
+Deploy fails during assets precompile. Test with `RAILS_ENV=production bundle exec rake assets:precompile`. Switched from ug to terser. Ran npm init in kpos root folder. Installed esline and used it to find javascript errors. Would these work in ES5 not ES6?
 
 ```
 /home/kpos/Projects/kpos/app/assets/javascripts/application.js
