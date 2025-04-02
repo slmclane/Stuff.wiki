@@ -140,6 +140,30 @@ Added missing gems to gemfile, also added capistrano-rbenv to replace capsitran-
 
 Pushed code and deployed branch, got an error saying that there was no javascript runtime. Installed nodejs with apt install nodejs. Got another error on deploy saying my gems can't be found. SSHd as deploy user and ran bundle install in the latest release folder in webapps. Got another error from uglifier. Updated uglifier gem and changed environments/production.rb to use `config.assets.js_compressor = Uglifier.new(harmony: true)`. Deploy failed again due to the merchant gem not including rexml anymore. Added rexml to gemfile. Deploy still doesn't work due to an issue with uglifier. Need to switch from uglifier to terser or something. 
 
+Switched from ug to terser. Ran npm init in kpos root folder. Installed esline and used it to find javascript errors. Would these work in ES5 not ES6?
+
+```
+/home/kpos/Projects/kpos/app/assets/javascripts/application.js
+  23:1  error  '$' is not defined  no-undef
+
+/home/kpos/Projects/kpos/app/assets/javascripts/cable.js
+  11:3   error  'App' is not defined          no-undef
+  11:15  error  'ActionCable' is not defined  no-undef
+
+/home/kpos/Projects/kpos/app/assets/javascripts/services.js
+  1:1  error  '$' is not defined  no-undef
+  2:3  error  '$' is not defined  no-undef
+
+/home/kpos/Projects/kpos/app/assets/javascripts/users.js
+  2:3  error  '$' is not defined  no-undef
+  3:5  error  '$' is not defined  no-undef
+  7:1  error  '$' is not defined  no-undef
+  8:1  error  '$' is not defined  no-undef
+
+✖ 9 problems (9 errors, 0 warnings)
+
+```
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
@@ -154,4 +178,6 @@ Pushed code and deployed branch, got an error saying that there was no javascrip
 |3/19/25|1 hrs|updated kposch to ubuntu 16|
 |3/22/25|2 hrs|updated kposch to ubuntu 18, troubleshoot deploy|
 |3/24/25|0.75 hrs|troubleshoot deploy|
+|3/27/25|.5 hrs|updated kposch to ubuntu 20|
+|4/1/25|.5 hrs|deploy, set up npm|
 |--|--|--|
