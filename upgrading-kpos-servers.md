@@ -14,4 +14,8 @@ updated to ubuntu 20. Had to comment out zabbix repo from sources.list.d because
 
 https://help.ubuntu.com/community/RemoveOldKernels
 
+Can't SSH into kposch. Terminus shows that the connection was established but `closed with error: end of file`. SSHing from command line shows `kex_exchange_identification: read: Connection reset by peer`. 
+
+
+
 3/27/25 0.5 hrs updated kposch to ubuntu 20
