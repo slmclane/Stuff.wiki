@@ -16,6 +16,7 @@ https://help.ubuntu.com/community/RemoveOldKernels
 
 Can't SSH into kposch. Terminus shows that the connection was established but `closed with error: end of file`. SSHing from command line shows `kex_exchange_identification: read: Connection reset by peer`. 
 
-
+Dan restored to a snapshot from 3/25 and now I can SSH in. Ubuntu is version 18, but sources.list shows focal instead of bionic. Ran `sudo apt-get autoremove`. Was prompted to update config files for openssl, cups-browser and etckeeper, opted to not update. Got pink screen for configuring openssh-server, selected keep local version currently installed. A restart is required, need to ask Dan to reboot.
 
 3/27/25 0.5 hrs updated kposch to ubuntu 20
+4/3/2025 0.25 ran autoremove and cleared space in boot. 
