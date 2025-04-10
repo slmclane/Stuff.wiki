@@ -20,6 +20,21 @@ Dan restored to a snapshot from 3/25 and now I can SSH in. Ubuntu is version 18,
 
 rebooted and started dist upgrade. Got conf update prompts for openssl (n). sysctl (y), cups-browsed (n), etckeeper (y). Upgraded to 20 and ran autoremove.
 
+removing old kernels
+
+After upgrade to 20, there is 87% usage on /boot. This will probably fill up during the next dist upgrade. Installed GParted, there is 72 GB free on the root partition. However, I can't shrink this partition while SSH'd in. 4.15.0-213 is the current kernel in use. There are 2 other installed kernels present:
+
+`dpkg -l | grep linux-image`:
+```
+ii  linux-image-3.5.0-54-generic  
+ii  linux-image-4.15.0-213-generic 
+ii  linux-image-5.4.0-212-generic  
+```
+
+Last time I tried purging unused kernels, I purged everything before 4.15. This caused a kernel error and the system needed to be restored. Opted instead to remove 5.4, since a newer kernel will probably be installed in the next dist upgrade. 
+
+Ran `sudo apt purge linux-image-5.4.0-212-generic`. This freed 60 MB from the boot partition. Ran autoremove and autoclean. Need to ask Dan to reboot and make sure it comes back up before carrying out further upgrades. 
+
 3/27/25 0.5 hrs updated kposch to ubuntu 20
 4/3/2025 0.25 ran autoremove and cleared space in boot. 
 4/7 0.25 upgraded to ubuntu 20 again
