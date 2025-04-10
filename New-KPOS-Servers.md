@@ -180,4 +180,5 @@ Deploy fails during assets precompile. Test with `RAILS_ENV=production bundle ex
 |3/24/25|0.75 hrs|troubleshoot deploy|
 |3/27/25|.5 hrs|updated kposch to ubuntu 20|
 |4/1/25|.5 hrs|deploy, set up npm|
+|4/9/25|.25 hrs|removed old kernels from kposch|
 |--|--|--|
