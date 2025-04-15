@@ -41,7 +41,16 @@ cups-browsed opted n
 
 finished upgrade to ubuntu 22
 
+reboot required
+openssl opted n
+sshd_config pink screen - kept current version
+cups-browsed opted n
+
+finished upgrade to 24, ran autoremove
+
+
 3/27/25 0.5 hrs updated kposch to ubuntu 20
 4/3/2025 0.25 ran autoremove and cleared space in boot. 
 4/7 0.25 upgraded to ubuntu 20 again
 4/11 0.25 upgraded to ubuntu 22
+4/14 0.5 upgraded to 24, troubleshoot deploy
