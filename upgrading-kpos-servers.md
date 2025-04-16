@@ -48,9 +48,35 @@ cups-browsed opted n
 
 finished upgrade to 24, ran autoremove
 
+Dan asked to make sure open-vm-tools is installed. `open-vm-tools` command not found. Checked `vmware-toolbox-cmd -v`, got 9.2.3.21136 (build-1031360)
+Ran `apt-get open-vm-tools`. 
+
+On install, was prompted to update:
+*  `Configuration file '/etc/vmware-tools/poweroff-vm-default'` and 
+* `poweron-vm-default`, `resume-vm-default`, 
+* `/etc/vmware-tools/scripts/vmware/network`, 
+* /etc/vmware-tools/statechange.subr, 
+* /etc/vmware-tools/suspend-vm-default, . 
+Opted Y for each one. Install seemed to complete, but not all configs were updated due to mysql errors. Need to troubleshoot.
+
+```
+dpkg: error processing package mysql-server (--configure):
+2025-04-16T05:30:26.782406Z 0 [ERROR] [MY-010946] [Server] Failed to start mysqld daemon. Check mysqld error log.
+Job for mysql.service failed because the control process exited with error code.
+See "systemctl status mysql.service" and "journalctl -xeu mysql.service" for details.
+      Error: 38 (Function not implemented)
+        CPU: 1.216s
+    Process: 219864 ExecStartPre=/usr/share/mysql/mysql-systemd-start pre (code=exited, status=0/SUCCESS)
+    Process: 219873 ExecStart=/usr/sbin/mysqld (code=exited, status=1/FAILURE)
+```
+
+open-vm-tools still returns command not found, but `vmware-toolbox-cmd -v` was upgraded to `12.4.5.49651 (build-23787635)`
+
+kposdb: Checked `vmware-toolbox-cmd -v`, got 11.3.0.29534 (build-18090558)
 
 3/27/25 0.5 hrs updated kposch to ubuntu 20
 4/3/2025 0.25 ran autoremove and cleared space in boot. 
 4/7 0.25 upgraded to ubuntu 20 again
 4/11 0.25 upgraded to ubuntu 22
 4/14 0.5 upgraded to 24, troubleshoot deploy
+4/15 0.25, upgraded open-vm-tools
