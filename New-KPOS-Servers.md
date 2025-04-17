@@ -164,6 +164,8 @@ Deploy fails during assets precompile. Test with `RAILS_ENV=production bundle ex
 
 ```
 
+Examined errors, they may be caused by my eslint config and every fix I looked at resulted in ignoring the errors, which wouldn't fix the asset precompile. Main error is `TypeError: Cannot read property 'version' of undefined`. Downgraded execJS gem from 2.10 to 2.7, asset precompile seems to complete now. Need to try redeploying. 
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
@@ -181,4 +183,7 @@ Deploy fails during assets precompile. Test with `RAILS_ENV=production bundle ex
 |3/27/25|.5 hrs|updated kposch to ubuntu 20|
 |4/1/25|.5 hrs|deploy, set up npm|
 |4/9/25|.25 hrs|removed old kernels from kposch|
+|4/11/25|.5 hrs|upgraded kposch to ubuntu 24|
+|4/15/25|.25 hrs|upgraded open-vm-tools on kposch|
+|4/16/25|.75 hrs|fixed asset precompile on kpos5|
 |--|--|--|
