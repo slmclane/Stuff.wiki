@@ -168,6 +168,8 @@ Examined errors, they may be caused by my eslint config and every fix I looked a
 
 Redeploying still failed. Updated mysql2 gem to latest, then added kposch to /etc/hosts file. Deploy finished successfully. Unable to start the rails server. Need to see how this gets automatically started on the other machines. 
 
+Fixed server issues by manually copying bin and config folders, Gemfile from Projects folder. Ran bundle install from the /var/webapps/kpos/shared directory, gems were installed. Now I can start the server, but navigating there shows that styles have not been applied. 
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
@@ -188,5 +190,5 @@ Redeploying still failed. Updated mysql2 gem to latest, then added kposch to /et
 |4/11/25|.5 hrs|upgraded kposch to ubuntu 24|
 |4/15/25|.25 hrs|upgraded open-vm-tools on kposch|
 |4/16/25|.75 hrs|fixed asset precompile on kpos5|
-|4/22/25|.75 hrs|fixed deploy on kpos5|
+|4/22/25|1.25 hrs|fixed deploy on kpos5|
 |--|--|--|
