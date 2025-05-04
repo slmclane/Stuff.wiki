@@ -170,6 +170,8 @@ Redeploying still failed. Updated mysql2 gem to latest, then added kposch to /et
 
 Fixed server issues by manually copying bin and config folders, Gemfile from Projects folder. Ran bundle install from the /var/webapps/kpos/shared directory, gems were installed. Now I can start the server, but navigating there shows that styles have not been applied. 
 
+The styles issue was not indicated in the production log, but an error appeared in the browser console: `cannot GET public/assets/application<digest>.css/js`. This indicates that the precompiled assets for css and js are not accessible. Upgraded rails-sass gem, the sass gem was deprecated. Installed sass to npm. Also installed sass-embedded gem, none of these steps fixed styles after committing/pushing/deploying. Checked permissions on kposdb, deploy has read permissions on all kpos files in /var/webapps and this matches the permissions on kposdb. Ran chmod 755 to grant execute permissions for deploy on the assets folder. Styles worked after doing this. The favicon still can't be found. The favicon file appears to be empty, created a new icon and committed. The new icon was added to /var/webapps, but it still can't be found on the production application.
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
@@ -191,5 +193,6 @@ Fixed server issues by manually copying bin and config folders, Gemfile from Pro
 |4/15/25|.25 hrs|upgraded open-vm-tools on kposch|
 |4/16/25|.75 hrs|fixed asset precompile on kpos5|
 |4/22/25|1.25 hrs|fixed deploy on kpos5|
-|4/22/25|0.25 hrs|troubleshoot styles|
+|5/3/25|0.25 hrs|troubleshoot styles|
+|5/4/25|1.5 hrs|fix styles|
 |--|--|--|
