@@ -74,6 +74,13 @@ open-vm-tools still returns command not found, but `vmware-toolbox-cmd -v` was u
 
 kposdb: Checked `vmware-toolbox-cmd -v`, got 11.3.0.29534 (build-18090558)
 
+MySQL keeps failing to restart on kpos1. Checked mysql logs: `error: unknown variable 'query_cache_limit=1M'.`
+
+Commented this line out of config file:
+`query_cache_limit      = 1M`
+
+The error continues to appear in the log. 
+
 3/27/25 0.5 hrs updated kposch to ubuntu 20
 4/3/2025 0.25 ran autoremove and cleared space in boot. 
 4/7 0.25 upgraded to ubuntu 20 again
