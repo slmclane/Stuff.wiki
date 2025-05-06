@@ -1,0 +1,25 @@
+|--|--|--|
+|--|--|--|
+| 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
+2/25/25 | 1.5 hrs | ruby/rails setup, mysql 
+2/27/25 | 0.25 hrs | checked old VM for kpos changes 
+3/1/25 | 1 hrs | checked other old VM, fixed db migration 
+|3/2/25|0.5 hrs| backed up database from other dev vm|
+|3/5/25|0.75 hrs|backed up db from kposdb, imported db backup|
+|3/9/25|1.5 hrs|updated ruby, rails and dependent gems. Attempted deploy to localhost on dipnet5 computer|
+|3/14/25|1.5 hrs|troubleshoot local deploy|
+|3/17/25|0.5 hrs|troubleshoot local deploy|
+|3/19/25|1 hrs|updated kposch to ubuntu 16|
+|3/22/25|2 hrs|updated kposch to ubuntu 18, troubleshoot deploy|
+|3/24/25|0.75 hrs|troubleshoot deploy|
+|3/27/25|.5 hrs|updated kposch to ubuntu 20|
+|4/1/25|.5 hrs|deploy, set up npm|
+|4/9/25|.25 hrs|removed old kernels from kposch|
+|4/11/25|.5 hrs|upgraded kposch to ubuntu 24|
+|4/15/25|.25 hrs|upgraded open-vm-tools on kposch|
+|4/16/25|.75 hrs|fixed asset precompile on kpos5|
+|4/22/25|1.25 hrs|fixed deploy on kpos5|
+|5/3/25|0.25 hrs|troubleshoot styles|
+|5/4/25|2 hrs|fix styles, troubleshoot mysql|
+|5/5/25|0.25 hrs|fix mysql|
+|--|--|--|
