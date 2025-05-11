@@ -22,4 +22,5 @@
 |5/3/25|0.25 hrs|troubleshoot styles|
 |5/4/25|2 hrs|fix styles, troubleshoot mysql|
 |5/5/25|0.25 hrs|fix mysql|
+|5/11/25|1.5 hrs|back up and examine config files that weren't upgraded|
 |--|--|--|
