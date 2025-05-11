@@ -89,7 +89,11 @@ MySQL is usable on kposch.
 
 Need to check these programs for updates and maybe back up config files:
 
-openssl, cups-browsed, etckeeper, openssh-server, /etc/pam.d/su
+- [ ] openssl - Backed up to /etc/ssh/sshd_config amd ssh_config smclane folder. Files ware updated on 2/11/2025 and 3/19/2025.
+- [ ] cups-browsed - config file has 2 actual uncommented lines. Will see if there are any issues. May need to upgrade on kposdb.
+- [ ] etckeeper - Ignoring since etckeeper was installed right before OS upgrades
+- [ ] openssh-server: Backed up to /etc/ssl/openssl smclane folder. File was updated on 7/10/2017.
+- [ ] /etc/pam.d/su - Backed up su to smclane folder. File was updated 5/27/2015.
 
 <hr>
 
