@@ -95,6 +95,17 @@ Need to check these programs for updates and maybe back up config files:
 - [ ] openssh-server: Backed up to /etc/ssl/openssl smclane folder. File was updated on 7/10/2017.
 - [ ] /etc/pam.d/su - Backed up su to smclane folder. File was updated 5/27/2015.
 
+Ask Dan if he uses zabbix:
+
+```
+W: http://repo.zabbix.com/zabbix/2.4/ubuntu/dists/trusty/InRelease: Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details.
+W: An error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error: http://repo.zabbix.com/zabbix/2.4/ubuntu trusty InRelease: The following signatures were invalid:
+```
+
+kposdb is on Ubuntu 20.04 and requires a restart.
+
+kposch is on Ubuntu 24.10, ran `sudo apt-get dist-upgrade`. Upgrade seems to fail, can't connect to google IP. Might not need to upgrade. 
+
 <hr>
 
 3/27/25 0.5 hrs updated kposch to ubuntu 20
