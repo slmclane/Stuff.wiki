@@ -172,27 +172,22 @@ Fixed server issues by manually copying bin and config folders, Gemfile from Pro
 
 The styles issue was not indicated in the production log, but an error appeared in the browser console: `cannot GET public/assets/application<digest>.css/js`. This indicates that the precompiled assets for css and js are not accessible. Upgraded rails-sass gem, the sass gem was deprecated. Installed sass to npm. Also installed sass-embedded gem, none of these steps fixed styles after committing/pushing/deploying. Checked permissions on kposdb, deploy has read permissions on all kpos files in /var/webapps and this matches the permissions on kposdb. Ran chmod 755 to grant execute permissions for deploy on the assets folder. Styles worked after doing this. The favicon still can't be found. The favicon file appears to be empty, created a new icon and committed. The new icon was added to /var/webapps, but it still can't be found on the production application.
 
-|--|--|--|
-|--|--|--|
-| 2/24/25 | 1.5 hrs | set up ubuntu and started ruby/rails setup 
-2/25/25 | 1.5 hrs | ruby/rails setup, mysql 
-2/27/25 | 0.25 hrs | checked old VM for kpos changes 
-3/1/25 | 1 hrs | checked other old VM, fixed db migration 
-|3/2/25|0.5 hrs| backed up database from other dev vm|
-|3/5/25|0.75 hrs|backed up db from kposdb, imported db backup|
-|3/9/25|1.5 hrs|updated ruby, rails and dependent gems. Attempted deploy to localhost on dipnet5 computer|
-|3/14/25|1.5 hrs|troubleshoot local deploy|
-|3/17/25|0.5 hrs|troubleshoot local deploy|
-|3/19/25|1 hrs|updated kposch to ubuntu 16|
-|3/22/25|2 hrs|updated kposch to ubuntu 18, troubleshoot deploy|
-|3/24/25|0.75 hrs|troubleshoot deploy|
-|3/27/25|.5 hrs|updated kposch to ubuntu 20|
-|4/1/25|.5 hrs|deploy, set up npm|
-|4/9/25|.25 hrs|removed old kernels from kposch|
-|4/11/25|.5 hrs|upgraded kposch to ubuntu 24|
-|4/15/25|.25 hrs|upgraded open-vm-tools on kposch|
-|4/16/25|.75 hrs|fixed asset precompile on kpos5|
-|4/22/25|1.25 hrs|fixed deploy on kpos5|
-|5/3/25|0.25 hrs|troubleshoot styles|
-|5/4/25|2 hrs|fix styles, troubleshoot mysql|
-|--|--|--|
+Ran `bundle update`, accidentally updated all gems. The rails server can't run after doing this (puma error). Undid this by reverting changes on `gemfile.lock` and running `bundle pristine`. Updated figaro gem.
+
+500 error on logout. Rails runs this query from `config/initializers/devise.rb:232` and crashes afterward.
+```
+SELECT timeclocks.* FROM timeclocks WHERE timeclocks.user_id = 908 AND timeclocks.out_at IS NULL AND timeclocks.location_id =
+1 ORDER BY timeclocks.id DESC LIMIT 1;
+```
+
+which returns successfully. a POST error shows in browser console:
+```
+POST | http://127.0.0.1:3000/users/sign_out
+500 Internal Server Error
+```
+
+The logout button points to `destroy_user_session_path`, which is this route:
+```
+destroy_user_session DELETE /users/sign_out(.:format) 
+devise/sessions#destroy
+```
