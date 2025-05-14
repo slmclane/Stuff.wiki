@@ -172,7 +172,7 @@ Fixed server issues by manually copying bin and config folders, Gemfile from Pro
 
 The styles issue was not indicated in the production log, but an error appeared in the browser console: `cannot GET public/assets/application<digest>.css/js`. This indicates that the precompiled assets for css and js are not accessible. Upgraded rails-sass gem, the sass gem was deprecated. Installed sass to npm. Also installed sass-embedded gem, none of these steps fixed styles after committing/pushing/deploying. Checked permissions on kposdb, deploy has read permissions on all kpos files in /var/webapps and this matches the permissions on kposdb. Ran chmod 755 to grant execute permissions for deploy on the assets folder. Styles worked after doing this. The favicon still can't be found. The favicon file appears to be empty, created a new icon and committed. The new icon was added to /var/webapps, but it still can't be found on the production application.
 
-Ran `bundle update`, accidentally updated all gems. The rails server can't run after doing this (puma error). Undid this by reverting changes on `gemfile.lock` and running `bundle pristine`. Updated figaro gem.
+Ran `bundle update`, accidentally updated all gems. The rails server can't run after doing this (puma error). Undid this by reverting changes on `gemfile.lock` and running `bundle pristine`. Updated figaro gem. Updated rake to 13.2.1 (was 13.0.1)
 
 500 error on logout. Rails runs this query from `config/initializers/devise.rb:232` and crashes afterward.
 ```
