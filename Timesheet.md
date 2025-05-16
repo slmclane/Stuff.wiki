@@ -24,5 +24,6 @@
 |5/5/25|0.25 hrs|fix mysql|
 |5/11/25|1.5 hrs|back up and examine config files that weren't upgraded|
 |5/12/25|.25 hrs||
-|5/13/25|1.5 hrs|Updated gems, found signout bug|
+|5/13/25|1.5 hrs|Updated gems, testing, found signout bug|
+|5/15/25|1.25 hrs|testing, fixed signout bug, reboot kposdb|
 |--|--|--|
