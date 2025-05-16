@@ -102,9 +102,11 @@ W: http://repo.zabbix.com/zabbix/2.4/ubuntu/dists/trusty/InRelease: Key is store
 W: An error occurred during the signature verification. The repository is not updated and the previous index files will be used. GPG error: http://repo.zabbix.com/zabbix/2.4/ubuntu trusty InRelease: The following signatures were invalid:
 ```
 
-kposdb is on Ubuntu 20.04 and requires a restart.
-
 kposch is on Ubuntu 24.10, ran `sudo apt-get dist-upgrade`. Upgrade seems to fail, can't connect to google IP. Might not need to upgrade. 
+
+kposdb is on Ubuntu 20.04, rebooted. 
+
+Ask Marvin: What compatibility issues with db server, how to start rails server on boot, kiosk mode?
 
 <hr>
 
