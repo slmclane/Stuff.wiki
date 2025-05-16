@@ -32,3 +32,20 @@ Other instances of update_attributes:
 * transactions_controller line 535 - commented out
 
 Attempted each of these update methods, each of them resulted in a crash. Resolved each by using the update method instead of update_attributes.
+
+### Testing models and methods
+
+Models:
+*  charges               
+*  daily_service_summary 
+*  daily_summary - ask Marvin about this         
+*  locations - can create, update, delete             
+*  payments - need to run a payment              
+*  print_logs            
+*  roles                 
+*  schema_migrations     
+*  services - can create, update, delete              
+*  timeclocks - update successfully            
+*  transactions - need to test payment          
+*  users - can create, update, delete          
+*  zipinfo
