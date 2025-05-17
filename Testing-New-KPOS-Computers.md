@@ -52,28 +52,46 @@ Models:
 
 
 Marvin's Kiosk Setup
-
 - [x] Ubuntu Desktop 20.04
 - [ ] Change the hostname
+- [ ] Install `ssh curl git nmap wget apache2 libmysqlclient-dev nodejs mailutils`
 - [ ] Copy over authorized_keys, id_rsa, and id_rsa.pub into your ~/.ssh directory, and chmod them.
+- [ ] Copy over an existing deploy user's authorized_keys, id_rsa, and id_rsa.pub
+- [ ] Copy VirtualHost to /etc/apache2/sites-available/kpos.conf.
+- [ ] Copy the kpos.key file from /etc/ssl/private
+- [ ] Copy the kpos*.crt files from /usr/local/share/ca-certificates from kposdb and update the certificates 
 - [ ] Comment out the Listen 80 line in this apache2 conf file
-- [ ] Install phusion passenger 
+- [ ] Install phusion passenger: https://www.phusionpassenger.com/docs/advanced_guides/install_and_upgrade/standalone/install/oss/noble.html
 - [x] Install the latest version of ruby
 - [x] Install bundler
-- [ ] Copy over an existing deploy user's authorized_keys, id_rsa, and id_rsa.pub
 - [ ] Install google-chrome
-- [ ] Copy VirtualHost to /etc/apache2/sites-available/kpos.conf.
 - [ ] Enable the kpos site and restart apache
 - [x] `mkdir -p /var/webapps/kpos/shared/config`
 - [x] sudo chown -R deploy:deploy /var/webapps
-- [ ] Copy the kpos*.crt files from /usr/local/share/ca-certificates from one machine to this new vm and update the certificates 
-- [ ] Copy the kpos.key file from /etc/ssl/private
 - [x] Copy files in the /var/kpos/shared/config 
 - [ ] Make sure the database.yml points to the ip of kposdb
 - [x] deploy the app locally
 - [ ] Set up a kiosk desktop mode
+- [ ] Create cashier user
 - [ ] Enable automatic login for the cashier
 - [ ] Disable screen blanking 
 - [ ] import the /usr/local/share/ca-certificates/kpos-ca.crt
 - [ ] Install postfix. 
 - [ ] Add the logrotate entry
+
+Copy over authorized_keys, id_rsa, and id_rsa.pub into your ~/.ssh directory, and chmod them.
+Copy over an existing deploy user's authorized_keys, id_rsa, and id_rsa.pub
+* kpos1 ~/.ssh contains authorized_keys, id_rsa, and id_rsa.pub (files modified 2015-2017)
+* kposdb ~/.ssh contains authorized_keys, id_rsa, and id_rsa.pub (files modified 2020)
+* Will probably have an easier time copying from kpos1, files are likely identical
+
+Copy VirtualHost to /etc/apache2/sites-available/kpos.conf.
+* Most of the file is within virtualhost, but the 2nd line references ruby 2.5.5. Need to compare with my conf file (if any). Might come from passenger?
+
+
+Copy the kpos.key file from /etc/ssl/private on kposdb
+* can only enter folder as root user
+
+Copy the kpos*.crt files from /usr/local/share/ca-certificates
+* On kposdb, kpos-ca.crt and kpos.crt are present. Need to scp these over.
+
