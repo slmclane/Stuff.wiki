@@ -95,5 +95,7 @@ Copy the kpos.key file from /etc/ssl/private on kposdb
 Copy the kpos*.crt files from /usr/local/share/ca-certificates
 * On kposdb, kpos-ca.crt and kpos.crt are present. Need to scp these over.
 
-Had to copy kpos.pem and kpos-ca.pem for apache2 to start.
+Had to copy kpos.pem and kpos-ca.pem for apache2 to start. Installed apache2 libmysqlclient-dev mailutils individually. Copied over apache2 config file, made it point to ruby path for rbenv in deploy's home folder (got path from `which ruby`). Enabled apache2 site, app is accessible from `https://kpos5`. Need to set up kiosk mode.
+
+https://chatgpt.com/share/6828f1ee-59f0-8000-9554-9749465a1a06
 
