@@ -54,25 +54,25 @@ Models:
 Marvin's Kiosk Setup
 - [x] Ubuntu Desktop 20.04
 - [ ] Change the hostname
-- [ ] Install `ssh curl git nmap wget apache2 libmysqlclient-dev nodejs mailutils`
-- [ ] Copy over authorized_keys, id_rsa, and id_rsa.pub into your ~/.ssh directory, and chmod them.
-- [ ] Copy over an existing deploy user's authorized_keys, id_rsa, and id_rsa.pub
-- [ ] Copy VirtualHost to /etc/apache2/sites-available/kpos.conf.
-- [ ] Copy the kpos.key file from /etc/ssl/private
-- [ ] Copy the kpos*.crt files from /usr/local/share/ca-certificates from kposdb and update the certificates 
-- [ ] Comment out the Listen 80 line in this apache2 conf file
-- [ ] Install phusion passenger: https://www.phusionpassenger.com/docs/advanced_guides/install_and_upgrade/standalone/install/oss/noble.html
+- [x] Install `ssh curl git nmap wget apache2 libmysqlclient-dev nodejs mailutils`
+- [x] Copy over authorized_keys, id_rsa, and id_rsa.pub into your ~/.ssh directory, and chmod them.
+- [x] Copy over an existing deploy user's authorized_keys, id_rsa, and id_rsa.pub
+- [x] Copy VirtualHost to /etc/apache2/sites-available/kpos.conf.
+- [x] Copy the kpos.key file from /etc/ssl/private
+- [x] Copy the kpos*.crt files from /usr/local/share/ca-certificates from kposdb and update the certificates 
+- [x] Comment out the Listen 80 line in this apache2 conf file
+- [x] Install phusion passenger: https://www.phusionpassenger.com/docs/advanced_guides/install_and_upgrade/standalone/install/oss/noble.html
 - [x] Install the latest version of ruby
 - [x] Install bundler
 - [ ] Install google-chrome
-- [ ] Enable the kpos site and restart apache
+- [x] Enable the kpos site and restart apache
 - [x] `mkdir -p /var/webapps/kpos/shared/config`
 - [x] sudo chown -R deploy:deploy /var/webapps
 - [x] Copy files in the /var/kpos/shared/config 
 - [ ] Make sure the database.yml points to the ip of kposdb
 - [x] deploy the app locally
 - [ ] Set up a kiosk desktop mode
-- [ ] Create cashier user
+- [x] Create cashier user
 - [ ] Enable automatic login for the cashier
 - [ ] Disable screen blanking 
 - [ ] import the /usr/local/share/ca-certificates/kpos-ca.crt
@@ -95,3 +95,4 @@ Copy the kpos.key file from /etc/ssl/private on kposdb
 Copy the kpos*.crt files from /usr/local/share/ca-certificates
 * On kposdb, kpos-ca.crt and kpos.crt are present. Need to scp these over.
 
+Had to copy kpos.pem and kpos-ca.pem for apache2 to start.
