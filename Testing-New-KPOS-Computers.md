@@ -49,3 +49,31 @@ Models:
 *  transactions - need to test payment          
 *  users - can create, update, delete          
 *  zipinfo
+
+
+Marvin's Kiosk Setup
+
+- [ ] Ubuntu Desktop 20.04
+- [ ] Change the hostname
+- [ ] Copy over authorized_keys, id_rsa, and id_rsa.pub into your ~/.ssh directory, and chmod them.
+- [ ] Comment out the Listen 80 line in this apache2 conf file
+- [ ] Install phusion passenger 
+- [ ] Install the latest version of ruby
+- [ ] Install bundler
+- [ ] Copy over an existing deploy user's authorized_keys, id_rsa, and id_rsa.pub
+- [ ] Install google-chrome
+- [ ] Copy VirtualHost to /etc/apache2/sites-available/kpos.conf.
+- [ ] Enable the kpos site and restart apache
+- [ ] `mkdir -p /var/webapps/kpos/shared/config`
+- [ ] sudo chown -R deploy:deploy /var/webapps
+- [ ] Copy the kpos*.crt files from /usr/local/share/ca-certificates from one machine to this new vm and update the certificates 
+- [ ] Copy the kpos.key file from /etc/ssl/private
+- [ ] Copy files in the /var/kpos/shared/config 
+- [ ] Make sure the database.yml points to the ip of kposdb
+- [ ] deploy the app locally
+- [ ] Set up a kiosk desktop mode
+- [ ] Enable automatic login for the cashier
+- [ ] Disable screen blanking 
+- [ ] import the /usr/local/share/ca-certificates/kpos-ca.crt
+- [ ] Install postfix. 
+- [ ] Add the logrotate entry
