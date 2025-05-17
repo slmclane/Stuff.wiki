@@ -26,4 +26,5 @@
 |5/12/25|.25 hrs||
 |5/13/25|1.5 hrs|Updated gems, testing, found signout bug|
 |5/15/25|1.25 hrs|testing, fixed signout bug, reboot kposdb|
+|5/1/25|1.25 hrs|contacted Marvin, followed setup steps|
 |--|--|--|
