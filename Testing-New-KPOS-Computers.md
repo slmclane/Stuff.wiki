@@ -53,7 +53,7 @@ Models:
 
 Marvin's Kiosk Setup
 - [x] Ubuntu Desktop 20.04
-- [ ] Change the hostname
+- [x] Change the hostname
 - [x] Install `ssh curl git nmap wget apache2 libmysqlclient-dev nodejs mailutils`
 - [x] Copy over authorized_keys, id_rsa, and id_rsa.pub into your ~/.ssh directory, and chmod them.
 - [x] Copy over an existing deploy user's authorized_keys, id_rsa, and id_rsa.pub
@@ -64,7 +64,7 @@ Marvin's Kiosk Setup
 - [x] Install phusion passenger: https://www.phusionpassenger.com/docs/advanced_guides/install_and_upgrade/standalone/install/oss/noble.html
 - [x] Install the latest version of ruby
 - [x] Install bundler
-- [ ] Install google-chrome
+- [x] Install google-chrome
 - [x] Enable the kpos site and restart apache
 - [x] `mkdir -p /var/webapps/kpos/shared/config`
 - [x] sudo chown -R deploy:deploy /var/webapps
@@ -96,3 +96,4 @@ Copy the kpos*.crt files from /usr/local/share/ca-certificates
 * On kposdb, kpos-ca.crt and kpos.crt are present. Need to scp these over.
 
 Had to copy kpos.pem and kpos-ca.pem for apache2 to start.
+
