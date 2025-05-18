@@ -139,6 +139,9 @@ Installed postfix. Checked config on kposch with `sudo dpkg-reconfigure postfix`
 * Force synchronous updates on mail queue? No
 * All other settings use default.
 
-Created cahsier user with same pass as deploy. Enabled auto login.
+Created cashier user with same pass as deploy. Enabled auto login.
 
-Created kiosk-browser.service and enabled: sudo systemctl enable kiosk-browser.service
+Followed this guide to enable the auto-kiosk on startup: https://pimylifeup.com/ubuntu-chromium-kiosk/
+* Created new file /lib/systemd/system/kiosk.service that autostarts Chromium as the cashier.
+* The guide runs a script to change chromium config, but that doesn't work because the path to chromium config is wrong, because I installed it from the app center it is installed as a snap, which I can't find the config for. 
+* checked service logs with `journalctl -u kiosk`
