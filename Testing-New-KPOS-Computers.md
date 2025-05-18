@@ -69,15 +69,15 @@ Marvin's Kiosk Setup
 - [x] `mkdir -p /var/webapps/kpos/shared/config`
 - [x] sudo chown -R deploy:deploy /var/webapps
 - [x] Copy files in the /var/kpos/shared/config 
-- [ ] Make sure the database.yml points to the ip of kposdb
+- [x] Make sure the database.yml points to the ip of kposdb
 - [x] deploy the app locally
 - [ ] Set up a kiosk desktop mode
 - [x] Create cashier user
 - [ ] Enable automatic login for the cashier
 - [ ] Disable screen blanking 
 - [ ] import the /usr/local/share/ca-certificates/kpos-ca.crt
-- [ ] Install postfix. 
-- [ ] Add the logrotate entry
+- [x] Install postfix. 
+- [x] Add the logrotate entry
 
 Copy over authorized_keys, id_rsa, and id_rsa.pub into your ~/.ssh directory, and chmod them.
 Copy over an existing deploy user's authorized_keys, id_rsa, and id_rsa.pub
@@ -112,6 +112,7 @@ Pre-connect to network tasks
 
 Post-connect to network tasks
 * Verify connection to kposdb - all db queries should be applied there and not locally when running production env
+* test postfix: echo 'test message hello' | mailx -s 'test subject' strykermclane@gmail.com
 * clone disk image to other servers
 * run setup script so that new hostnames are applied
 
@@ -129,3 +130,15 @@ WARNING: Use strings for Figaro configuration. 1 was converted to "1".
 WARNING: Use strings for Figaro configuration. true was converted to "true".
 All come from application.yml
 
+Installed postfix. Checked config on kposch with `sudo dpkg-reconfigure postfix` and replicated it:
+* Mode: Satellite
+* Mail name: kpos5.ci.kenai.ak.us
+* SMTP Relay Host: 192.168.20.103 - does this point to mail.kenai.city?
+* Recipient for root and postmaster mail:  blank
+* Other destinations to accept mail for: kpos5.ci.kenai.ak.us, kpos5, localhost.ci.kenai.ak.us, localhost, localhost.localdomain
+* Force synchronous updates on mail queue? No
+* All other settings use default.
+
+Created cahsier user with same pass as deploy. Enabled auto login.
+
+Created kiosk-browser.service and enabled: sudo systemctl enable kiosk-browser.service
