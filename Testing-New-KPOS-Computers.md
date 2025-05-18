@@ -99,3 +99,33 @@ Had to copy kpos.pem and kpos-ca.pem for apache2 to start. Installed apache2 lib
 
 https://chatgpt.com/share/6828f1ee-59f0-8000-9554-9749465a1a06
 
+Marvin call
+* Connect to kposdb: can have kposdb entry in /etc/hosts file, but database.yml can also show the IP addr for kposdb.
+* Try running transactions on the old boxes after the new ones are set up. Might need different device/host names to avoid conflicts
+* Successfully ran a transaction by manually entering my card info.
+* Updating gems is a good idea, run rails migration guide to update code for new rails. Gems should 
+
+Pre-connect to network tasks
+* kiosk mode
+* auto-login cashier
+* import certs as cashier
+
+Post-connect to network tasks
+* Verify connection to kposdb - all db queries should be applied there and not locally when running production env
+* clone disk image to other servers
+* run setup script so that new hostnames are applied
+
+Ask Dan
+* IP address of kposdb - 192.168.19.13?
+* public IP for video camera
+* Authorize.net sandbox account/credentials, need to reactivate
+* snapshot of kposdb
+* run jasper report
+* ask for CC reader, zebra printer, cash drawer? 
+
+warnings:
+WARNING: Use strings for Figaro configuration. ["admin", "cashier"] was converted to "[\"admin\", \"cashier\"]".
+WARNING: Use strings for Figaro configuration. 1 was converted to "1".
+WARNING: Use strings for Figaro configuration. true was converted to "true".
+All come from application.yml
+
