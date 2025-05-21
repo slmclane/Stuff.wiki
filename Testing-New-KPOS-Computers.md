@@ -145,3 +145,14 @@ Followed this guide to enable the auto-kiosk on startup: https://pimylifeup.com/
 * Created new file /lib/systemd/system/kiosk.service that autostarts Chromium as the cashier.
 * The guide runs a script to change chromium config, but that doesn't work because the path to chromium config is wrong, because I installed it from the app center it is installed as a snap, which I can't find the config for. 
 * checked service logs with `journalctl -u kiosk`
+
+
+Apache stopped working for some reason. Passenger does not appear to be running, added these lines to kpos.conf and restarted apache:
+
+```
+                PassengerEnabled on
+                PassengerAppEnv production
+                RailsEnv production
+```
+
+It still isn't working and the logs don't say why.
