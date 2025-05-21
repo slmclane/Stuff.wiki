@@ -28,4 +28,6 @@
 |5/15/25|1.25 hrs|testing, fixed signout bug, reboot kposdb|
 |5/16/25|1.25 hrs|contacted Marvin, followed setup steps|
 |5/17/25|5.5 hrs|apache2 config, call with Marvin|
+|5/17/25|4.5 hrs|apache2 config, kiosk mode|
+|5/17/25|1 hrs|apache2, passenger troubleshooting|
 |--|--|--|
