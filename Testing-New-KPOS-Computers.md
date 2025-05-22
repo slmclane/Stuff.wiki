@@ -155,4 +155,26 @@ Apache stopped working for some reason. Passenger does not appear to be running,
                 RailsEnv production
 ```
 
-It still isn't working and the logs don't say why.
+Regenerated the cert:
+```
+openssl req -x509 -nodes -days 365 -newkey rsa:2048 \
+  -keyout /etc/ssl/private/kpos.key \
+  -out /etc/ssl/certs/kpos.pem \
+  -subj "/CN=localhost"
+```
+
+Turns out the issue was caused by me changing the database connection information in config/database.yml. When connected to the city's network, it should use kposdb as the database server. When testing locally, it should use localhost for the db.
+
+database.yml:
+```
+production:
+  adapter: mysql2
+  encoding: utf8
+  database: kpos
+  host: localhost #change this to 192.168.19.13 after connecting to city network.
+  port: 3306
+```
+
+Changed this and restarted apache with `sudo systemctl restart apache2`
+
+Enabled kiosk auto-start with sudo systemctl enable kiosk.
