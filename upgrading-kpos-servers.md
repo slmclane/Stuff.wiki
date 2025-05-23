@@ -108,6 +108,15 @@ kposdb is on Ubuntu 20.04, rebooted.
 
 Ask Marvin: What compatibility issues with db server, how to start rails server on boot, kiosk mode?
 
+u[dated kposdb
+
+```
+Configuration file '/etc/mysql/mysql.conf.d/mysqld.cnf'
+ ==> Modified (by you or by a script) since installation.
+ ==> Package distributor has shipped an updated version.
+*** mysqld.cnf (Y/I/N/O/D/Z) [default=N] ? n
+```
+
 <hr>
 
 3/27/25 0.5 hrs updated kposch to ubuntu 20
