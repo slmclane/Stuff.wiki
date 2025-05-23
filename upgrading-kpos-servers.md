@@ -109,6 +109,11 @@ kposdb is on Ubuntu 20.04, rebooted.
 Ask Marvin: What compatibility issues with db server, how to start rails server on boot, kiosk mode?
 
 u[dated kposdb
+sudo apt-get install --reinstall google-chrome-stable
+sudo apt update
+sudo apt upgrade
+need to: back up mysqld.cnf then sudo apt dist-upgrade
+
 
 ```
 Configuration file '/etc/mysql/mysql.conf.d/mysqld.cnf'
