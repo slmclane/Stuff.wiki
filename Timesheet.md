@@ -31,4 +31,5 @@
 |5/19/25|4.5 hrs|apache2 config, kiosk mode|
 |5/20/25|1 hrs|apache2, passenger troubleshooting|
 |5/20/25|1.5 hrs|troubleshooting, fixed apache|
+|5/20/25|0.5 hrs|upgrade kposdb|
 |--|--|--|
