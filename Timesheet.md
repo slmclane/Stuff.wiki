@@ -32,4 +32,5 @@
 |5/20/25|1 hrs|apache2, passenger troubleshooting|
 |5/20/25|1.5 hrs|troubleshooting, fixed apache|
 |5/20/25|0.5 hrs|upgrade kposdb|
+|5/20/25|1.25 hrs|finished kposdb upgrade, merged kpos code|
 |--|--|--|
