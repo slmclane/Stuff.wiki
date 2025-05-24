@@ -108,20 +108,42 @@ kposdb is on Ubuntu 20.04, rebooted.
 
 Ask Marvin: What compatibility issues with db server, how to start rails server on boot, kiosk mode?
 
-u[dated kposdb
+updated kposdb
 sudo apt-get install --reinstall google-chrome-stable
 sudo apt update
 sudo apt upgrade
 need to: back up mysqld.cnf then sudo apt dist-upgrade
 
+Prompted to update configuration file '/etc/mysql/mysql.conf.d/mysqld.cnf', opted to keep current file. 
 
+Upgraded to ubuntu 22 successfully. 
+
+Started upgrade to ubuntu 24. Got prompted to update configuration file '/etc/apache2/ports.conf' Opted to keep current file. 
+
+diff:
 ```
-Configuration file '/etc/mysql/mysql.conf.d/mysqld.cnf'
- ==> Modified (by you or by a script) since installation.
- ==> Package distributor has shipped an updated version.
-*** mysqld.cnf (Y/I/N/O/D/Z) [default=N] ? n
+--- /etc/apache2/ports.conf     2020-06-10 10:25:30.487152068 -0800
++++ /etc/apache2/ports.conf.dpkg-new    2024-03-18 04:35:36.000000000 -0800
+@@ -2,7 +2,7 @@
+ # have to change the VirtualHost statement in
+ # /etc/apache2/sites-enabled/000-default.conf
+ 
+-#Listen 80
++Listen 80
+ 
+ <IfModule ssl_module>
+        Listen 443
+@@ -11,5 +11,3 @@
+ <IfModule mod_gnutls.c>
+        Listen 443
+ </IfModule>
+-
+-# vim: syntax=apache ts=4 sw=4 sts=4 sr noet
 ```
 
+Got prompted to update configuration file '/etc/fwupd/fwupd.conf', opted to keep current version.
+
+Successfully upgraded to ubuntu 24, mysql console starts successfully.
 <hr>
 
 3/27/25 0.5 hrs updated kposch to ubuntu 20
