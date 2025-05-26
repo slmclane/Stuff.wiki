@@ -30,7 +30,8 @@
 |5/18/25|5.5 hrs|apache2 config, call with Marvin|
 |5/19/25|4.5 hrs|apache2 config, kiosk mode|
 |5/20/25|1 hrs|apache2, passenger troubleshooting|
-|5/20/25|1.5 hrs|troubleshooting, fixed apache|
-|5/20/25|0.5 hrs|upgrade kposdb|
-|5/20/25|1.25 hrs|finished kposdb upgrade, merged kpos code|
+|5/21/25|1.5 hrs|troubleshooting, fixed apache|
+|5/22/25|0.5 hrs|upgrade kposdb|
+|5/23/25|1.25 hrs|finished kposdb upgrade, merged kpos code|
+|5/25/25|4 hrs|heroku, tides table|
 |--|--|--|
