@@ -34,4 +34,5 @@
 |5/22/25|0.5 hrs|upgrade kposdb|
 |5/23/25|1.25 hrs|finished kposdb upgrade, merged kpos code|
 |5/25/25|4 hrs|heroku, tides table|
+|5/26/25|4 hrs|tides table, dipnet-admin upgrade|
 |--|--|--|
