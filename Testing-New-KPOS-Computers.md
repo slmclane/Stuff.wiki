@@ -177,4 +177,22 @@ production:
 
 Changed this and restarted apache with `sudo systemctl restart apache2`
 
+Useful commands:
+* 
+* rails_env=production bin/rails console
+* systemctl restart apache2
+
+
 Enabled kiosk auto-start with sudo systemctl enable kiosk.
+
+Testing at Kenai.city:
+* Magtek card reader doesn't work - need to copy config from old box.
+  * Ran `gem install libusb magtek_card_reader` in project folder and also /var/webapps/kpos/current.
+  * Ran `sudo apt-get install libusb-1.0-0-dev`.
+  * Added /etc/udev/rules.d/90-usbpermission.rules
+  * Added kpos and cashier user to plugdev group.
+* Successfully connected to kposdb by making these changes:
+  * Added line to /etc/hosts: `192.168.19.13 kposdb`
+  * Modified database.yml: under production: `host: kposdb` 
+* Attempted to test postfix, installed mailutils. Ran test command, didn't receive an email. 
+* Video cameras aren't available yet and the printer isn't available either.  
