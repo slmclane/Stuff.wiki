@@ -36,4 +36,6 @@
 |5/25/25|4 hrs|heroku, tides table|
 |5/26/25|4 hrs|tides table, dipnet-admin upgrade|
 |5/27/25|1.5 hrs|dipnet-admin upgrade, heroku deploy|
+|5/28/25|1.5 hrs|test at city hall|
+|5/29/25|2 hrs|fix credit card reader|
 |--|--|--|
