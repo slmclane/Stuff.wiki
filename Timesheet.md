@@ -39,5 +39,5 @@
 |5/28/25|1.5 hrs|test at city hall|
 |5/29/25|2 hrs|fix credit card reader|
 |5/30/25|1.5 hrs|fix credit card reader|
-|5/31/25|2 hrs|fix credit card reader, dipnet admin|
+|5/31/25|3 hrs|fix credit card reader, dipnet admin|
 |--|--|--|
