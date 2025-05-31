@@ -36,11 +36,15 @@ Backend is dipnet-admin on Heroku. Used for announcements
 
 https://github.com/City-of-Kenai/dipnet-admin
 
+https://dashboard.heroku.com/apps/lit-hamlet-65777
+
 Publish changes to heroku: `git push heroku master`
 
 ## KPOS
 
 https://github.com/mfrederickson/kpos
+
+https://github.com/mfrederickson/magtek_card_reader.git
 
 ssh into kpos1:
 `ssh -p 2287 smclane@cok.afterzero.org`
