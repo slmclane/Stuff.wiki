@@ -42,4 +42,5 @@
 |5/31/25|3|fix credit card reader, dipnet admin|
 |6/1/25|2.5|simulate locations|
 |6/5/25|1.75|printer testing at rec center|
+|6/7/25|2.5|printer testing at rec center, nb video button|
 |--|--|--|
