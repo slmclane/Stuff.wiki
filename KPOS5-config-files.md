@@ -1,0 +1,39 @@
+/etc/hosts
+
+```
+27.0.0.1 localhost kpos5
+# 127.0.0.1 localhost
+# 127.0.1.1 kpos5
+# 127.0.0.1 kposch.local kpos5.kenai.city
+192.168.19.13 kposdb
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+
+```
+
+/etc/apache2/sites-enabled/kpos.conf
+
+```
+ServerName kpos5
+```
+
+/etc/postfix/main.cf
+```
+myhostname = kpos5.home.local
+mydestination = kpos5.home.local, kpos5, localhost.localdomain, localhost
+```
+
+/var/webapps/kpos/shared/config/application.yml
+```
+MY_LOCATION: "1"
+```
+
+/lib/systemd/system/kiosk.service
+```
+ExecStart=/usr/bin/chromium-browser https://kpos5 -noerrdialogs --disable-infobars --no-first-run --start-maximized --kiosk
+```
