@@ -36,4 +36,17 @@ MY_LOCATION: "1"
 /lib/systemd/system/kiosk.service
 ```
 ExecStart=/usr/bin/chromium-browser https://kpos5 -noerrdialogs --disable-infobars --no-first-run --start-maximized --kiosk
+
+```
+
+
+```
+
+sudo nano /var/webapps/kpos/shared/config/database.yml
+sudo nano /var/webapps/kpos/shared/config/application.yml
+sudo nano /lib/systemd/system/kiosk.service
+sudo nano /etc/apache2/sites-enabled/kpos.conf
+sudo nano /etc/hosts
+sudo nano /etc/postfix/main.cf
+sudo hostnamectl set-hostname kpos8
 ```
