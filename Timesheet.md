@@ -44,4 +44,7 @@
 |6/5/25|1.75|printer testing at rec center|
 |6/7/25|2.5|printer testing at rec center, nb video button|
 |6/11/25|1.75|printer testing at rec center|
+|6/16/25|0.75|set up clone|
+|6/17/25|0.15|set up clone|
+|6/18/25|1.75|printer testing at rec center|
 |--|--|--|
