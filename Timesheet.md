@@ -47,4 +47,6 @@
 |6/16/25|0.75|set up clone|
 |6/17/25|0.25|set up clone|
 |6/18/25|1.75|printer testing at rec center|
+|6/18/25|0.25|fix chromium issue on clone computer|
+|6/18/25|3.25|printer testing at rec center|
 |--|--|--|
