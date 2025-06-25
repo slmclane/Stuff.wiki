@@ -50,3 +50,5 @@ sudo nano /etc/hosts
 sudo nano /etc/postfix/main.cf
 sudo hostnamectl set-hostname kpos8
 ```
+
+delete chromium singleton files
