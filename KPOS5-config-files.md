@@ -76,3 +76,25 @@ Group=cashier
 [Install]
 WantedBy=graphical.target
 ```
+
+kiosk service troubleshooting
+
+```
+cashier@kpos2:~$ DISPLAY=:0 XAUTHORITY=/home/cashier/.Xauthority /usr/bin/chromium-browser --noerrdialogs --disable-infobars --kiosk https://kpos2
+
+(chrome:8546): Gtk-WARNING **: 14:52:55.794: GTK+ module /snap/chromium/3137/gnome-platform/usr/lib/gtk-2.0/modules/libcanberra-gtk-module.so cannot be loaded.
+GTK+ 2.x symbols detected. Using GTK+ 2.x and GTK+ 3 in the same process is not supported.
+Gtk-Message: 14:52:55.794: Failed to load module "canberra-gtk-module"
+
+(chrome:8546): Gtk-WARNING **: 14:52:55.796: GTK+ module /snap/chromium/3137/gnome-platform/usr/lib/gtk-2.0/modules/libcanberra-gtk-module.so cannot be loaded.
+GTK+ 2.x symbols detected. Using GTK+ 2.x and GTK+ 3 in the same process is not supported.
+Gtk-Message: 14:52:55.796: Failed to load module "canberra-gtk-module"
+[8546:8682:0625/145255.826236:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[8546:8682:0625/145255.826285:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[8546:8682:0625/145255.826301:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[8546:8682:0625/145255.826314:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[8546:8682:0625/145255.868897:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+[8546:8678:0625/145255.892736:ERROR:dbus/bus.cc:408] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+
+
+```
