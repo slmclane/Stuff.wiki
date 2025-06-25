@@ -52,3 +52,27 @@ sudo hostnamectl set-hostname kpos8
 ```
 
 delete chromium singleton files
+```
+rm -rf /home/cashier/snap/chromium/common/chromium/Singleton*
+```
+
+
+/lib/systemd/system/kiosk.service
+```
+[Unit]
+Description=Chromium Kiosk
+Wants=graphical.target
+After=graphical.target
+
+[Service]
+Environment=DISPLAY=:0
+Type=simple
+# ExecStartPre=/opt/kiosk/cleanup_kiosk.sh
+ExecStart=/usr/bin/chromium-browser https://kpos2 -noerrdialogs --disable-infob>
+Restart=always
+User=cashier
+Group=cashier
+
+[Install]
+WantedBy=graphical.target
+```
