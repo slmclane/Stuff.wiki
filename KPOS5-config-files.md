@@ -49,6 +49,8 @@ sudo nano /etc/apache2/sites-enabled/kpos.conf
 sudo nano /etc/hosts
 sudo nano /etc/postfix/main.cf
 sudo hostnamectl set-hostname kpos8
+Ubuntu settings: change keyboard shortcut
+Chromium settings: change startup page
 ```
 
 delete chromium singleton files
