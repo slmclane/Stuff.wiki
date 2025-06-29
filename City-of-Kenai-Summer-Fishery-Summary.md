@@ -29,6 +29,11 @@ var today_el = document.querySelector("ul.tides li[data-day='" + d.toString() + 
 document.querySelector('#tides .current').innerHTML = today_el.innerHTML;
 ```
 
+Weather API call: https://api.weather.gov/gridpoints/AER/120,212/forecast
+
+>How do I determine the gridpoint for my location?
+You can retrieve the metadata for a given latitude/longitude coordinate with the /points endpoint (https://api.weather.gov/points/{lat},{lon}).
+The forecastGridData property will provide a link to the correct gridpoint for that location.
 
 Backend is dipnet-admin on Heroku. Used for announcements
 
