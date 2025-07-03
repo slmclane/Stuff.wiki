@@ -51,4 +51,7 @@
 |6/18/25|3.25|printer testing at rec center|
 |6/25/25|4|clone computers at city hall, set up dipnet1 at rec center|
 |6/29/25|1|fix weather and tides on dipnet app|
+|6/30/25|2.5|set up computer at north beach, south beach|
+|7/1/25|2.25|set up computer at city dock|
+|7/2/25|2.25|configure computer at north beach, south beach|
 |--|--|--|
