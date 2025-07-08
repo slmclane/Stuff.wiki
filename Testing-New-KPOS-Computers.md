@@ -196,3 +196,34 @@ Testing at Kenai.city:
   * Modified database.yml: under production: `host: kposdb` 
 * Attempted to test postfix, installed mailutils. Ran test command, didn't receive an email. 
 * Video cameras aren't available yet and the printer isn't available either.  
+
+
+Enabling license plate video
+Got ips for cameras:
+NB east
+NB west
+Sb cannery
+
+Camera feeds didn't work on production due to mixed content error. Created proxy in apache2 config to allow the content.
+
+```
+Sudo a2enmod proxy, proxy_http, headers
+
+Kpos.conf, added to virtual host blocks:
+# Proxy IP camera MJPEG stream to browser-safe HTTPS
+ProxyPass        /camera-feed http://10.0.0.1/mjpg/video.mjpg
+ProxyPassReverse /camera-feed http://10.0.0.1/mjpg/video.mjpg
+
+# Optional: Increase timeout for video streaming
+ProxyTimeout 300
+
+# Optional: Prevent caching of live stream
+<Location "/camera-feed">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires 0
+</Location>
+
+```
+
+Didn't add optional stuff. Need to repeat this at SB.
