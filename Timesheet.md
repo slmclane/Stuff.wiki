@@ -55,5 +55,5 @@
 |7/1/25|2.25|set up computer at city dock|
 |7/2/25|2.25|configure computer at north beach, south beach|
 |7/7/25|3|configure cameras at north beach, fix dipnet app|
-|7/8/25|1|fix dipnet app fish counts|
+|7/8/25|2|fix dipnet app fish counts, thumbnails|
 |--|--|--|
