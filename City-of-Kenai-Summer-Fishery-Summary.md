@@ -37,6 +37,9 @@ The forecastGridData property will provide a link to the correct gridpoint for t
 
 Backend is dipnet-admin on Heroku. Used for announcements
 
+old river cam url:
+https://video.kenai.city/belugadock/rivercam1.stream/playlist.m3u8
+
 ## dipnet-admin
 
 https://github.com/City-of-Kenai/dipnet-admin
