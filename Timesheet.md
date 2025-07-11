@@ -47,8 +47,8 @@
 |6/16/25|0.75|set up clone|
 |6/17/25|0.25|set up clone|
 |6/18/25|1.75|printer testing at rec center|
-|6/18/25|0.25|fix chromium issue on clone computer|
-|6/18/25|3.25|printer testing at rec center|
+|6/21/25|0.25|fix chromium issue on clone computer|
+|6/22/25|3.25|printer testing at rec center|
 |6/25/25|4|clone computers at city hall, set up dipnet1 at rec center|
 |6/29/25|1|fix weather and tides on dipnet app|
 |6/30/25|2.5|set up computer at north beach, south beach|
@@ -56,5 +56,6 @@
 |7/2/25|2.25|configure computer at north beach, south beach|
 |7/7/25|3|configure cameras at north beach, fix dipnet app|
 |7/8/25|2|fix dipnet app fish counts, thumbnails|
-|7/8/25|5.5|fix/upgrade kposdb, configure shacks, fix app|
+|7/9/25|5.5|fix/upgrade kposdb, configure shacks, fix app|
+|7/10/25|1|Add service to south beach, fix accordions on iphone app|
 |--|--|--|
