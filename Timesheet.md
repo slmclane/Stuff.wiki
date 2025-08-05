@@ -59,4 +59,5 @@
 |7/9/25|5.5|fix/upgrade kposdb, configure shacks, fix app|
 |7/10/25|1|Add service to south beach, fix accordions on iphone app|
 |7/11/25|1|fix receipt issue for day use tents|
+|8/5/25|0.5|data dump|
 |--|--|--|
