@@ -1,3 +1,30 @@
+6/17/2026
+
+Updated gems (notably updated puma from v3 to v6 and sass to sassc). 
+
+Ran these commands on kpos5:
+```
+# Update your current system
+sudo apt update
+sudo apt upgrade -y
+sudo apt dist-upgrade -y
+sudo apt autoremove --purge -y
+
+# Install the upgrade tool
+sudo apt install update-manager-core
+
+# Perform the upgrade
+sudo do-release-upgrade
+```
+
+Got a message saying there is nothing to update to:
+```
+Checking for a new Ubuntu release There is no development version of an LTS available. To upgrade to the latest non-LTS development release set Prompt=normal in /etc/update-manager/release-upgrades.
+```
+Determined that there isn't an upgrade path from 24.06 to 26.04. Repeated the same process on kposdb.
+
+Merged updated gemfile into master branch and redeployed to kpos5. Not sure if I need to deploy to kposdb (there isn't a deploy config, but it was last released on 2025-07-19)
+
 |--|--|--|
 |--|--|--|
 | 2/24/25 | 1.5 | set up ubuntu and started ruby/rails setup 
