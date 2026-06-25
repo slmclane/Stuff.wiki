@@ -1,48 +1,30 @@
-🧩 Summary of Changes and Affected Files
+Deploy to localhost: `cap production deploy`
 
-Here’s a clean markdown-formatted summary of everything that changed during troubleshooting.
-
-🧩 1. Rails / Bundler issue (initial problem)
-Symptom
+Error after deploying (`/var/log/apache2/error.log`):
+```
 stringio 3.1.7 already activated, but Gemfile requires 3.2.0
-Cause
+```
 
 Passenger was loading a different Ruby/gem context than your CLI, mixing system and app gems.
 
-Files involved
-Gemfile.lock (stringio version constraint)
-Passenger runtime environment (Apache + Ruby selection)
-🧩 2. Apache Passenger Ruby configuration
-What changed
+Fix: 
+```
+sudo nano /etc/apache2/sites-enabled/kpos.conf
 
-You updated Apache config to fix Ruby selection:
-
-Before
+Replace
 PassengerDefaultRuby /home/deploy/.rbenv/shims/ruby
-After
-PassengerRuby /home/kpos/.rbenv/versions/3.4.2/bin/ruby
-Affected file
+with
+PassengerRuby /home/kpos/.rbenv/shims/ruby
+```
+New error appeared: `Permissions denied on /home/kpos/.rbenv/versions/3.4.2/bin/ruby`
 
-Likely:
+Old fix: Added execute permission so www-data can traverse /home/kpos
+New fix: Added read permissions on other users on /home/kpos: `chmod o+x /home/kpos`
 
-/etc/apache2/sites-available/kpos.conf
-or /etc/apache2/sites-enabled/<ssl-vhost>.conf
-Intent
-Remove incorrect deploy shim usage
-Force correct rbenv Ruby for Passenger
-🧩 3. Permission issue on Ruby execution
-Error
-exec: /home/kpos/.rbenv/.../ruby: Permission denied
-What changed
+The application loads without getting an apache error. 
 
-You fixed filesystem permissions for Apache access.
+<hr>
 
-Affected paths
-/home/kpos
-/home/kpos/.rbenv
-/home/kpos/.rbenv/versions/3.4.2/bin/ruby
-Fix applied
-Added execute permission so www-data can traverse /home/kpos
 🧩 4. Bundler git dependency failure (final blocker)
 Error
 bootstrap4-datetime-picker-rails is not yet checked out
