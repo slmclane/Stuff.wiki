@@ -1,3 +1,7 @@
+* `sudo apt update`
+* `sudo apt upgrade -y`
+* `sudo apt autoremove`
+
 Deploy to localhost: `cap production deploy`
 
 Error after deploying (`/var/log/apache2/error.log`):
