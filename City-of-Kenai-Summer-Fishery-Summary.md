@@ -1,4 +1,8 @@
-Welcome to the Stuff wiki!
+|name|location|ip|
+|--|--|--|
+|kpos5|kenai dock||
+|kpos8|rec center||
+| | | |
 
 ## Kenai Dipnet App
 
