@@ -18,7 +18,7 @@ sudo nano /etc/apache2/sites-enabled/kpos.conf
 Replace
 PassengerDefaultRuby /home/deploy/.rbenv/shims/ruby
 with
-PassengerRuby /home/kpos/.rbenv/shims/ruby
+PassengerRuby /home/kpos/.rbenv/versions/3.4.2/bin/ruby
 ```
 New error appeared: `Permissions denied on /home/kpos/.rbenv/versions/3.4.2/bin/ruby`
 
@@ -26,6 +26,21 @@ Old fix: Added execute permission so www-data can traverse /home/kpos
 New fix: Added read permissions on other users on /home/kpos: `chmod o+x /home/kpos`
 
 The application loads without getting an apache error. 
+
+## Updating passenger from 6.0.27 to 6.1.16
+apt update was failing with `NO_PUBKEY D870AB033FB45BD1`
+```
+sudo apt install -y ca-certificates gnupg curl
+curl -fsSL https://oss-binaries.phusionpassenger.com/auto-software-signing-gpg-key.txt   | sudo gpg --dearmor -o /usr/share/keyrings/passenger.gpg
+sudo nano /etc/apt/sources.list.d/passenger.list
+```
+Replace existing with `deb [signed-by=/usr/share/keyrings/passenger.gpg] https://oss-binaries.phusionpassenger.com/apt/passenger noble main`
+```
+sudo apt update
+sudo gpg --keyserver keyserver.ubuntu.com --recv-keys D870AB033FB45BD1
+sudo apt install --only-upgrade passenger libapache2-mod-passenger
+
+```
 
 <hr>
 
