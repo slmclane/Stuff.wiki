@@ -2,6 +2,7 @@
 |--|--|--|--|
 |6/17/2026 -| 3.75 hrs | 24 miles | updated kpos5, kposdb at kenai dock. |
 |6/25/2026 -| 2 hrs | 18 miles | updated kpos8 at rec center. |
+|6 30|updated passenger, updated kpos2, downgrade stringio | miles | 3 hrs |
 | | | | |
 
 Updated gems (notably updated puma from v3 to v6 and sass to sassc). 
