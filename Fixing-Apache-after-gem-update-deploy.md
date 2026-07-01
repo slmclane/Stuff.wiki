@@ -2,6 +2,8 @@
 * `sudo apt upgrade -y`
 * `sudo apt autoremove`
 
+Navigate to dev folder as kpos user: `cd /home/Projects/kpos`
+Get latest code and gems updates: `git pull`
 Deploy to localhost: `cap production deploy`
 
 Error after deploying (`/var/log/apache2/error.log`):
@@ -10,6 +12,8 @@ stringio 3.1.7 already activated, but Gemfile requires 3.2.0
 ```
 
 Passenger was loading a different Ruby/gem context than your CLI, mixing system and app gems.
+
+APACHE2 should be configured to use the kpos user's ruby folder.
 
 Fix: 
 ```
