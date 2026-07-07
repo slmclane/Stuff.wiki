@@ -23,7 +23,10 @@ Replace
 PassengerDefaultRuby /home/deploy/.rbenv/shims/ruby
 with
 PassengerRuby /home/kpos/.rbenv/versions/3.4.2/bin/ruby
+or
+PassengerRuby /home/deploy/.rbenv/versions/3.4.2/bin/ruby
 ```
+Downgraded stringio in the gemfile. Unable to start application Because the kpos folder still used 3.2.0.
 New error appeared: `Permissions denied on /home/kpos/.rbenv/versions/3.4.2/bin/ruby`
 
 Old fix: Added execute permission so www-data can traverse /home/kpos
