@@ -2,9 +2,10 @@
 |--|--|--|--|
 |6/17/2026 -| 3.75 hrs | 24 miles | updated kpos5, kposdb at kenai dock. |
 |6/25/2026 -| 2 hrs | 18 miles | updated kpos8 at rec center. |
-|6 30|updated passenger, updated kpos2, downgrade stringio | 24 miles | 3 hrs |
-| 7 1|dropped off boxes| 27 miles | 0.25 hrs |
-|7 6| big fixes and printer testing | 24 miles | 3 hrs |
+|6/30|3 hrs | 24 miles | updated passenger, updated kpos2, downgrade stringio |
+| 7/1| 0.25 hrs |27 miles |dropped off boxes| 
+|7/6|  3 hrs | 30 miles | bug fixes and printer testing at rec center|
+|7/7|   hrs | miles | testing at shacks NB, SB, kenai dock |
 | | | | |
 
 Updated gems (notably updated puma from v3 to v6 and sass to sassc). 
