@@ -1,11 +1,14 @@
+### 2026
+
 |--|--|--|--|
 |--|--|--|--|
-|6/17/2026 -| 3.75 hrs | 24 miles | updated kpos5, kposdb at kenai dock. |
-|6/25/2026 -| 2 hrs | 18 miles | updated kpos8 at rec center. |
+|6/17 -| 3.75 hrs | 24 miles | updated kpos5, kposdb at kenai dock. |
+|6/25 -| 2 hrs | 18 miles | updated kpos8 at rec center. |
 |6/30|3 hrs | 24 miles | updated passenger, updated kpos2, downgrade stringio |
 | 7/1| 0.25 hrs |27 miles |dropped off boxes| 
 |7/6|  3 hrs | 30 miles | bug fixes and printer testing at rec center|
-|7/7|   hrs | miles | testing at shacks NB, SB, kenai dock |
+|7/7|  2 hrs | 35 miles | testing at shacks NB, SB, kenai dock |
+|7/8|  3.25 hrs | 30 miles | Fixed kpos1 network config, set up cameras at NB |
 | | | | |
 
 Updated gems (notably updated puma from v3 to v6 and sass to sassc). 
@@ -32,6 +35,8 @@ Checking for a new Ubuntu release There is no development version of an LTS avai
 Determined that there isn't an upgrade path from 24.06 to 26.04. Repeated the same process on kposdb.
 
 Merged updated gemfile into master branch and redeployed to kpos5. Not sure if I need to deploy to kposdb (there isn't a deploy config, but it was last released on 2025-07-19)
+
+### 2025
 
 |--|--|--|
 |--|--|--|
