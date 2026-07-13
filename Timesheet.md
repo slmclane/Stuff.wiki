@@ -10,6 +10,7 @@
 |7/7|  2 hrs | 35 miles | testing at shacks NB, SB, kenai dock |
 |7/8|  3.25 hrs | 30 miles | Fixed kpos1 network config, set up cameras at NB |
 |7/11|  1 hrs | 0 miles | Research receipt issue (upgrade to midnight) |
+|7/11|  3 hrs | 37 miles | Fix receipt issue, NB parking cam link, deployed updates to all shacks |
 | | | | |
 
 Updated gems (notably updated puma from v3 to v6 and sass to sassc). 
