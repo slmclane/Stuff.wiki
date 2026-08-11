@@ -120,6 +120,7 @@ SCP to local machine:
 Refresh local db with backup:
 `mysql -u kpos -p kpos < Downloads/kpos072424.sql`
 
+If you get an error about 'super privileges' when refreshing, you have to set the log_whatever setting in mysql from 0 to 1 as the root mysql user. 
 
 After refreshing the database, run this query in MySQL Workbench and export the results to a .csv. Zip the csv and send to Dan. Set where clause to current year.
 ```
