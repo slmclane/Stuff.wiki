@@ -2,16 +2,17 @@
 
 |--|--|--|--|
 |--|--|--|--|
-|6/17 -| 3.75 hrs | 24 miles | updated kpos5, kposdb at kenai dock. |
-|6/25 -| 2 hrs | 18 miles | updated kpos8 at rec center. |
+|6/17 | 3.75 hrs | 24 miles | updated kpos5, kposdb at kenai dock. |
+|6/25 | 2 hrs | 18 miles | updated kpos8 at rec center. |
 |6/30|3 hrs | 24 miles | updated passenger, updated kpos2, downgrade stringio |
-| 7/1| 0.25 hrs |27 miles |dropped off boxes| 
+| 7/1| 0.5 hrs |27 miles |dropped off boxes| 
 |7/6|  3 hrs | 30 miles | bug fixes and printer testing at rec center|
 |7/7|  2 hrs | 35 miles | testing at shacks NB, SB, kenai dock |
 |7/8|  3.25 hrs | 30 miles | Fixed kpos1 network config, set up cameras at NB |
 |7/11|  1 hrs | 0 miles | Research receipt issue (upgrade to midnight) |
 |7/11|  3 hrs | 37 miles | Fix receipt issue, NB parking cam link, deployed updates to all shacks |
 |7/16|  2 hrs | 37 miles | Implement party size default change, deployed update to all shacks |
+|8/10|  2 hrs | 28 miles | Data dump at rec center |
 | | | | |
 
 Updated gems (notably updated puma from v3 to v6 and sass to sassc). 
